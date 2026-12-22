@@ -455,6 +455,28 @@
 		</dict>
 		<dict>
 			<key>about</key>
+			<string>Bring per-conversation Hide Alerts to Messages on jailbroken iOS 6. Swipe left on a conversation to see Hide Alerts beside Delete in the iOS 6 button style.</string>
+			<key>app</key>
+			<false/>
+			<key>howto</key>
+			<array>
+				<string>Open the conversation list in Messages.</string>
+				<string>Swipe left on a conversation and tap the blue Hide Alerts button beside Delete.</string>
+				<string>To unmute it, swipe left and tap Show Alerts.</string>
+			</array>
+			<key>id</key>
+			<string>com.mbucc9000.messagemute</string>
+			<key>name</key>
+			<string>MessageMute</string>
+			<key>public</key>
+			<true/>
+			<key>tagline</key>
+			<string>Swipe left to mute a Messages conversation.</string>
+			<key>version</key>
+			<string>1.1.0</string>
+		</dict>
+		<dict>
+			<key>about</key>
 			<string>Fast search in Messages, like newer iOS. Every matching message shows (not just one per conversation), with the words in bold, plus matching conversations up top. Tap a result to jump straight to that message. Uses its own on-phone index.</string>
 			<key>app</key>
 			<false/>
@@ -535,7 +557,7 @@
 			<key>tagline</key>
 			<string>Front-camera shots, saved the way you saw them.</string>
 			<key>version</key>
-			<string>1.1.0</string>
+			<string>1.2.1</string>
 		</dict>
 		<dict>
 			<key>about</key>
@@ -579,6 +601,29 @@
 			<string>Find My Friends stops asking for your password.</string>
 			<key>version</key>
 			<string>1.0.1</string>
+		</dict>
+		<dict>
+			<key>about</key>
+			<string>Open PhotoBeam (its icon says Save Photos), type the address it shows into Safari on your other phone, and tap Save Photos. Your photos and videos go straight into Photos on that phone, then you can delete them from this one. No cable, no app on the other phone, no setup.</string>
+			<key>app</key>
+			<true/>
+			<key>howto</key>
+			<array>
+				<string>Open PhotoBeam (the Save Photos icon) on the old iPhone or iPod touch. Sharing is on.</string>
+				<string>On the new phone, type the address it shows into Safari, on the same Wi-Fi.</string>
+				<string>Tap Save Photos, then Save All New (or Choose Photos), then Save. They go into Photos.</string>
+				<string>When the page asks, tap Delete to free up space on the old device, and confirm there.</string>
+			</array>
+			<key>id</key>
+			<string>com.mbucc9000.photobeam</string>
+			<key>name</key>
+			<string>PhotoBeam</string>
+			<key>public</key>
+			<true/>
+			<key>tagline</key>
+			<string>Move photos and videos to your newer phone over Wi-Fi.</string>
+			<key>version</key>
+			<string>1.0.2</string>
 		</dict>
 		<dict>
 			<key>about</key>
@@ -820,6 +865,28 @@
 			<string>Stops iOS 6 closing your apps when it runs out of open files.</string>
 			<key>version</key>
 			<string>1.0.0</string>
+		</dict>
+		<dict>
+			<key>about</key>
+			<string>Lets older iOS (5 through 10, 32-bit devices) join newer routers set to WPA2/WPA3 (eero, Xfinity, most Wi-Fi 6 routers), on 5 GHz and 2.4 GHz. These networks show up and take the password but never join. WiFiCompat makes iOS join them with WPA2, which they still accept. WPA3-only networks still can't work.</string>
+			<key>app</key>
+			<false/>
+			<key>howto</key>
+			<array>
+				<string>Install it. Wi-Fi drops for a few seconds while it loads.</string>
+				<string>Go to Settings › Wi-Fi, tap the network and enter the password like normal.</string>
+				<string>If it still won't join, reboot once.</string>
+			</array>
+			<key>id</key>
+			<string>com.mbucc9000.wificompat</string>
+			<key>name</key>
+			<string>WiFiCompat</string>
+			<key>public</key>
+			<true/>
+			<key>tagline</key>
+			<string>Join newer routers set to WPA2/WPA3, on 5 GHz and 2.4 GHz.</string>
+			<key>version</key>
+			<string>1.1.0</string>
 		</dict>
 		<dict>
 			<key>about</key>
