@@ -101,13 +101,13 @@
 		</dict>
 		<dict>
 			<key>about</key>
-			<string>Adds the level from newer iPhones to the Camera grid. A line in the middle of the preview tilts as you tilt the phone and turns yellow when the shot is perfectly level. Shows whenever Grid is on.</string>
+			<string>Adds the level from newer iPhones to the Camera app. A line in the middle of the preview tilts as you tilt the phone and turns yellow when the shot is perfectly level. Works with Grid on or off.</string>
 			<key>app</key>
 			<false/>
 			<key>howto</key>
 			<array>
-				<string>In Camera, tap Options and turn Grid on.</string>
-				<string>Hold the phone about level: a line shows in the middle of the grid.</string>
+				<string>Open Camera in photo mode.</string>
+				<string>Hold the phone about level: a line shows in the middle of the screen.</string>
 				<string>Tilt until the line closes up and turns yellow, then take the shot.</string>
 			</array>
 			<key>id</key>
@@ -117,9 +117,9 @@
 			<key>public</key>
 			<true/>
 			<key>tagline</key>
-			<string>The level from newer iPhones, on the Camera grid.</string>
+			<string>The level from newer iPhones, in the Camera.</string>
 			<key>version</key>
-			<string>1.0.0</string>
+			<string>1.1.0</string>
 		</dict>
 		<dict>
 			<key>about</key>
@@ -623,7 +623,7 @@
 			<key>tagline</key>
 			<string>Move photos and videos to your newer phone over Wi-Fi.</string>
 			<key>version</key>
-			<string>1.0.2</string>
+			<string>1.0.3</string>
 		</dict>
 		<dict>
 			<key>about</key>
@@ -689,6 +689,28 @@
 			<true/>
 			<key>tagline</key>
 			<string>Schedule a text to send later.</string>
+			<key>version</key>
+			<string>1.0.0</string>
+		</dict>
+		<dict>
+			<key>about</key>
+			<string>Adds a search bar to the top of Settings, like newer iOS. Finds pages and the switches inside them, including your tweaks' and apps' settings. Tap a result to go straight there.</string>
+			<key>app</key>
+			<false/>
+			<key>howto</key>
+			<array>
+				<string>Open Settings and tap the search bar at the top.</string>
+				<string>Type what you're looking for, like "caps lock" or a tweak's name.</string>
+				<string>Tap a result to go to it.</string>
+			</array>
+			<key>id</key>
+			<string>com.mbucc9000.settingssearch</string>
+			<key>name</key>
+			<string>SettingsSearch</string>
+			<key>public</key>
+			<true/>
+			<key>tagline</key>
+			<string>A search bar for Settings.</string>
 			<key>version</key>
 			<string>1.0.0</string>
 		</dict>
